@@ -1,1 +1,32 @@
-<p>navbar works!</p>
+<nav class="app-navbar">
+  <div class="navbar-container d-flex align-items-center justify-content-between">
+    
+    <!-- Brand / Logo -->
+    <a class="navbar-brand d-flex align-items-center gap-2" routerLink="/">
+      <span class="brand-icon">✓</span>
+      <span class="brand-text">Task Management System</span>
+    </a>
+
+    <!-- Right Action Items -->
+    <div class="d-flex align-items-center gap-3">
+      
+      <!-- Logged In State -->
+      <ng-container *ngIf="authService.isLoggedInSignal()">
+        <div class="user-badge d-flex align-items-center gap-2">
+          <span class="status-dot"></span>
+          <span class="user-status-text">Logged In</span>
+        </div>
+        <button class="btn btn-logout" (click)="logout()">
+          Logout
+        </button>
+      </ng-container>
+
+      <!-- Logged Out State -->
+      <ng-container *ngIf="!authService.isLoggedInSignal()">
+        <a routerLink="/login" routerLinkActive="active" class="btn btn-nav-ghost">Login</a>
+        <a routerLink="/register" routerLinkActive="active" class="btn btn-nav-primary">Register</a>
+      </ng-container>
+
+    </div>
+  </div>
+</nav>
