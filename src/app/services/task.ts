@@ -2,23 +2,9 @@ import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
 import { environment } from '../environments/environment';
+import { TaskDto, TaskItem } from '../models/task';
 
 // 1. Interfaces matching your .NET TaskItem and TaskDto models
-export interface TaskItem {
-  id?: number;
-  title: string;
-  description: string;
-  status: string;
-  userId?: number;
-  createdAt?: string;
-  updatedAt?: string;
-}
-
-export interface TaskDto {
-  title: string;
-  description: string;
-  status: string;
-}
 
 @Injectable({
   providedIn: 'root'
