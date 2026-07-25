@@ -1,7 +1,8 @@
 import { Component, OnInit, signal, computed, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { TaskService, TaskItem, TaskDto } from '../services/task';
+import { TaskService } from '../services/task';
+import { TaskDto, TaskItem } from '../models/task';
 
 @Component({
   selector: 'app-dashboard',
