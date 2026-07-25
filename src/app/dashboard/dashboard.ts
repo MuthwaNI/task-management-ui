@@ -9,7 +9,7 @@ import { TaskService, TaskItem, TaskDto } from '../services/task';
   imports: [CommonModule, FormsModule],
   templateUrl: './dashboard.html'
 })
-export class DashboardComponent implements OnInit {
+export class Dashboard implements OnInit {
   private taskService = inject(TaskService);
 
   // Core Data
