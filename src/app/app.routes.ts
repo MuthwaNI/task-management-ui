@@ -1,7 +1,7 @@
 import { Routes } from '@angular/router';
 import { Login } from './auth/login/login';
 import { Register} from './auth/register/register';
-import { DashboardComponent } from './dashboard/dashboard';
+import { Dashboard } from './dashboard/dashboard';
 
 
 export const routes: Routes = [
@@ -27,7 +27,7 @@ export const routes: Routes = [
 
 {
  path:'dashboard',
- component:DashboardComponent
+ component:Dashboard
 }
 
 ];
