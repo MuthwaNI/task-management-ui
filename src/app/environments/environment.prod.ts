@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiUrl: 'http://tasksmanagementsystemapi.runasp.net/api'
+  apiUrl: 'https://taskmanagementsystem.somee.com/api'
 };
