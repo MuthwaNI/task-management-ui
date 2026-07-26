@@ -1,10 +1,8 @@
 # TaskManagementUi
-<img width="1363" height="697" alt="image" src="https://github.com/user-attachments/assets/ee550dcb-9ffe-45ee-a2b9-bd7cfa6bf231" />
-<img width="1350" height="695" alt="image" src="https://github.com/user-attachments/assets/7c3f9650-5a34-40a7-b6a8-fef538c94942" />
-<img width="1365" height="693" alt="image" src="https://github.com/user-attachments/assets/bb6e4745-f919-452a-875f-52a128245f80" />
-<img width="1348" height="695" alt="image" src="https://github.com/user-attachments/assets/53bc9def-afa2-41af-8ec2-79561fb307e2" />
-
-
+<img width="1357" height="697" alt="image" src="https://github.com/user-attachments/assets/78e4cda0-b5e4-4d6b-b795-0ebc8ddbe3cf" />
+<img width="1366" height="699" alt="image" src="https://github.com/user-attachments/assets/610e3c44-5dbf-4936-9998-912f6f8f0eae" />
+<img width="1364" height="697" alt="image" src="https://github.com/user-attachments/assets/e740c8d0-d7ff-4d9c-8258-050ff5faa715" />
+<img width="1362" height="691" alt="image" src="https://github.com/user-attachments/assets/3e915035-e8b1-4079-a448-d28253d0c566" />
 
 
 
